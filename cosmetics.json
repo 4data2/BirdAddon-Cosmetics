@@ -1,9 +1,21 @@
 {
   "users": [
     {
-      "uuid": "3129170d-39d3-4198-a4f5-ad077e475130",
-      "nameColor": "#FF55FF",
-      "hat": "crown"
+      "uuid": "YOUR-UUID-FOR-4FALSE",
+      "nameColor": "#55FFFF",
+      "hat": "crown",
+      "prefix": "⚡ ",
+      "suffix": " 🔮",
+      "letterStyles": {
+        "0": {
+          "color": "#FF5555",
+          "bold": true
+        },
+        "1-5": {
+          "color": "#FFFFFF",
+          "italic": true
+        }
+      }
     }
   ]
 }
