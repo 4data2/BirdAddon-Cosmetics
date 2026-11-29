@@ -4,7 +4,8 @@
       "uuid": "3129170d-39d3-4198-a4f5-ad077e475130",
       "username": "4False",
       "nameColor": "#FF55FF",
-      "hat": "crown"
+      "hat": "crown",
+      "cape": "swan_cape"
     }
   ],
   "titles": [
@@ -13,6 +14,7 @@
       "displayName": "Swan",
       "nameColor": "#FFFFFF",
       "hat": "crown",
+      "cape": "swan_cape",
       "prefix": "🦢 ",
       "suffix": " ✦",
       "italic": true,
