@@ -5,7 +5,7 @@
       "username": "4False",
       "nameColor": "#eee600",
       "hat": "duck_floatie",
-      "cape": "placeholder",
+      "capes": ["placeholder"],
       "prefix": "🦆 ",
       "suffix": " 𐔌՞. .՞𐦯"
     }
@@ -16,7 +16,7 @@
       "displayName": "Swan",
       "nameColor": "#FFFFFF",
       "hat": "swan_loaf",
-      "cape": "swan_cape",
+      "capes": ["swan_cape1","swan_cape2"],
       "prefix": "🦢 ",
       "suffix": " ✧",
       "italic": true,
