@@ -3,9 +3,11 @@
     {
       "uuid": "3129170d-39d3-4198-a4f5-ad077e475130",
       "username": "4False",
-      "nameColor": "#FF55FF",
-      "hat": "crown",
-      "cape": "swan_cape"
+      "nameColor": "#eee600",
+      "hat": "duck_floatie",
+      "cape": "placeholder",
+      "prefix": "🦆 ",
+      "suffix": " 𐔌՞. .՞𐦯"
     }
   ],
   "titles": [
@@ -13,10 +15,10 @@
       "id": "swan",
       "displayName": "Swan",
       "nameColor": "#FFFFFF",
-      "hat": "crown",
+      "hat": "swan_loaf",
       "cape": "swan_cape",
       "prefix": "🦢 ",
-      "suffix": " ✦",
+      "suffix": " ✧",
       "italic": true,
       "bold": false,
       "letterStyles": {
@@ -32,7 +34,7 @@
   ],
   "global": {
     "publicHats": [
-      "placeholder_hat"
+      "top_hat"
     ]
   }
 }
