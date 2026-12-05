@@ -3,18 +3,18 @@
     {
       "uuid": "3129170d-39d3-4198-a4f5-ad077e475130",
       "username": "4False",
-      "nameColor": "#55FFFF",
-      "hat": "duck_floatie",
+      "nameColor": "#000e2e",
+      "hat": "",
       "capes": ["placeholder"],
-      "prefix": "🦆 ",
-      "suffix": " 𐔌՞. .՞𐦯",
+      "prefix": "",
+      "suffix": "  ִֶָ☾.",
       "letterStyles": {
-        "0": { "color": "#0055FF" },
-        "1": { "color": "#00AAFF" },
-        "2": { "color": "#00FFFF" },
-        "3": { "color": "#FFFFFF" },
-        "4": { "color": "#FF55FF" },
-        "5": { "color": "#FF88CC" }
+        "0": { "color": "#0038b8","bold": true },
+        "1": { "color": "#4165b6","bold": true },
+        "2": { "color": "#6785ca","bold": true },
+        "3": { "color": "#879dd0","bold": true },
+        "4": { "color": "#a8b7d9","bold": true },
+        "5": { "color": "#ffffff","bold": true }
       }
     }
   ],
