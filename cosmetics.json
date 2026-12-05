@@ -3,11 +3,19 @@
     {
       "uuid": "3129170d-39d3-4198-a4f5-ad077e475130",
       "username": "4False",
-      "nameColor": "#eee600",
+      "nameColor": "#55FFFF",
       "hat": "duck_floatie",
       "capes": ["placeholder"],
       "prefix": "🦆 ",
-      "suffix": " 𐔌՞. .՞𐦯"
+      "suffix": " 𐔌՞. .՞𐦯",
+      "letterStyles": {
+        "0": { "color": "#0055FF" },
+        "1": { "color": "#00AAFF" },
+        "2": { "color": "#00FFFF" },
+        "3": { "color": "#FFFFFF" },
+        "4": { "color": "#FF55FF" },
+        "5": { "color": "#FF88CC" }
+      }
     }
   ],
   "titles": [
@@ -16,7 +24,7 @@
       "displayName": "Swan",
       "nameColor": "#FFFFFF",
       "hat": "swan_loaf",
-      "capes": ["swan_cape1","swan_cape2"],
+      "capes": ["swan_cape1", "swan_cape2"],
       "prefix": "🦢 ",
       "suffix": " ✧",
       "italic": true,
@@ -26,6 +34,84 @@
           "color": "#55FFFF",
           "bold": true
         }
+      },
+      "owners": [
+        "3129170d-39d3-4198-a4f5-ad077e475130"
+      ]
+    },
+    {
+      "id": "duck_title",
+      "displayName": "Duck Float",
+      "nameColor": "#55FFFF",
+      "hat": "duck_floatie",
+      "capes": ["placeholder"],
+      "prefix": "🦆 ",
+      "suffix": " 𐔌՞. .՞𐦯",
+      "letterStyles": {
+        "0": { "color": "#0055FF" },
+        "1": { "color": "#00AAFF" },
+        "2": { "color": "#00FFFF" },
+        "3": { "color": "#FFFFFF" },
+        "4": { "color": "#FF55FF" },
+        "5": { "color": "#FF88CC" }
+      },
+      "owners": [
+        "3129170d-39d3-4198-a4f5-ad077e475130"
+      ]
+    },
+    {
+      "id": "jvlle_style",
+      "displayName": "Jvlle Gradient",
+      "nameColor": "#00FFFF",
+      "hat": "duck_floatie",
+      "capes": ["placeholder"],
+      "prefix": "",
+      "suffix": "",
+      "letterStyles": {
+        "0": { "color": "#0000AA", "bold": true },
+        "1": { "color": "#0055FF", "bold": true },
+        "2": { "color": "#00AAAA" },
+        "3": { "color": "#00FFFF" },
+        "4": { "color": "#FFFFFF" }
+      },
+      "owners": [
+        "3129170d-39d3-4198-a4f5-ad077e475130"
+      ]
+    },
+    {
+      "id": "flotsams_style",
+      "displayName": "Flotsams Theme",
+      "nameColor": "#00FFFF",
+      "hat": "duck_floatie",
+      "capes": ["placeholder"],
+      "prefix": "🦈⋆·° ",
+      "suffix": " ˗ˏˋ°ω°ˎ˗",
+      "letterStyles": {
+        "0": { "color": "#0055FF" },
+        "1": { "color": "#00AAFF" },
+        "2": { "color": "#00FFFF" },
+        "3": { "color": "#FFFFFF" },
+        "4": { "color": "#FF55FF" },
+        "5": { "color": "#FF88CC" }
+      },
+      "owners": [
+        "3129170d-39d3-4198-a4f5-ad077e475130"
+      ]
+    },
+    {
+      "id": "lana_style",
+      "displayName": "2Lana Theme",
+      "nameColor": "#FF55FF",
+      "hat": "duck_floatie",
+      "capes": ["placeholder"],
+      "prefix": "",
+      "suffix": " ˚ʚɞ˚",
+      "letterStyles": {
+        "0": { "color": "#FF55FF" },
+        "1": { "color": "#FF88AA" },
+        "2": { "color": "#FFAACC" },
+        "3": { "color": "#FFCCDD" },
+        "4": { "color": "#FFEEFF" }
       },
       "owners": [
         "3129170d-39d3-4198-a4f5-ad077e475130"
